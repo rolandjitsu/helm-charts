@@ -12,10 +12,10 @@ repos:
       - id: typos
         stages: [pre-commit]
 
-  - repo: https://github.com/crate-ci/committed
-    rev: v1.1.11
+  - repo: https://github.com/rusty-crab-labs/convcommit
+    rev: v0
     hooks:
-      - id: committed
+      - id: convcommit
         stages: [commit-msg]
 
   - repo: local
