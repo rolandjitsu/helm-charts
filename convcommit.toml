@@ -1,0 +1,20 @@
+# Conventional Commits config for convcommit, migrated from committed.toml.
+# committed.toml enforced only the standard types with its capitalized-subject
+# rule off, so keep convcommit lenient here (no subject-length or imperative
+# checks) to preserve the prior behavior; tighten later if desired.
+allowed_types = [
+    "build",
+    "chore",
+    "ci",
+    "docs",
+    "feat",
+    "fix",
+    "perf",
+    "refactor",
+    "revert",
+    "style",
+    "test",
+]
+subject_capitalized = "ignore"
+subject_length = 0
+imperative = false
